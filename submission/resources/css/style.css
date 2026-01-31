@@ -84,3 +84,19 @@
 .resume-button {
 	animation: all 200ms ease-out;
 }
+
+.custom-card-img {
+	object-fit: cover;
+	height: min(20vw, 20vh);
+}
+
+.custom-card {
+	transition: all 300ms ease-out;
+}
+
+.custom-card:hover {
+	background-color: var(--inactive);
+	color: var(--primary);
+	outline: 3px solid var(--highlight);
+	box-shadow: 2px 2px 15px var(--primary);
+}
