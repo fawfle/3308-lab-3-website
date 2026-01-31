@@ -79,10 +79,17 @@
 .resume-button:hover {
 	color: var(--highlight);
 	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	border-color: var(--highlight);
 }
 
 .resume-button {
-	animation: all 200ms ease-out;
+	color: var(--primary);
+	text-decoration: none;
+	animation: all 300ms ease-out;
+
+	border: 2px solid var(--primary);
+	border-radius: 14px;
 }
 
 .custom-card-img {
