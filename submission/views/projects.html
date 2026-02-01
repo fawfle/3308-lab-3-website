@@ -10,6 +10,20 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 		<link rel="stylesheet" type="text/css" href="../resources/css/style.css">
+
+		<!-- inline style so loads after -->
+		<style>
+			.accordion-body {
+				background-color: var(--background);
+				color: var(--primary);
+			}
+			.accordion-button:not(.collapsed) {
+				background-color: var(--highlight);
+			}
+			.accordion-item {
+				border-width: 4px;
+			}
+		</style>
 	</head>
 
 	<body style="width: 100vw; height: 100vh;" class="body">
@@ -33,6 +47,81 @@
 				</div>
 			</div>
 		</nav>
+
+		<div class="text-center w-100" style="margin-top: 4%;">
+			<h1 class="page-header">Projects</h1>
+		</div>
+
+		<div class="container" style="max-width: 80%; margin-top: 4%; padding-bottom: 4%;">
+			<div class="accordion" id="accordionPanelsStayOpenExample">
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+						<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne" style="font-size: 24px">
+							Devil Puzzle Solver
+						</button>
+					</h2>
+					<div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+						<div class="accordion-body">
+							<div class="row">
+								<div class="col">
+									<img src="../resources/devil_puzzle_solution.png" class="img-fluid ms-2" alt="piano">
+								</div>
+								<div class="col-9 center-text">
+									<strong>Devil Puzzle Solver</strong>
+									<p>The "Devil Puzzle" is a 200pc octagonal puzzle made by Torched Products. The puzzle is incredibly difficult to do by hand so I wrote a computer program to solve it. The program used the DLX algorithm to search for solutions quickly. Part of the project was creating a tool to actually complete the puzzle [Shown to the left] that allows you to draw a piece and shows the corresponding place where it goes.</p>
+									<p style="margin-top: 1.5rem;">Unfortunately, the 200pc puzzle solution space was too large for my computer to search. Instead, it generates a solution to the 100pc puzzle version and fits the 200pc solution within that. Since the puzzle designers made the 200pc version by splitting up the 100pc version, mapping between the solutions is significantly faster than generating one from scratch. I hope to possibly revisit the problem to solve the 400pc version or find a way to complete the 200pc version without the 100pc solution.</p>
+									<a style="color: var(--highlight); text-decoration:	underline;" href="https://github.com/fawfle/devil-puzzle-solver" target="_blank">Link to Devil Puzzle Repository</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+						<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo" style="font-size: 24px">
+							StackScript
+						</button>
+					</h2>
+					<div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+						<div class="accordion-body">
+							<div class="row">
+								<div class="col">
+									<img src="../resources/stackscript.png" class="img-fluid ms-2" alt="stackscript">
+								</div>
+								<div class="col-9 center-text">
+									<strong>StackScript</strong>
+									<p>StackScript is a stack oriented programming language that focuses entirely on a single stack of information. The project consists of an interpreter capable of running stackscript and providing error messages at runtime. The klanugage supports functions and multiple stack operations and can be used to implement search and sort (programs available in the repository). The project taught me a lot about how interpreters are built and the steps that go into making them such as lexical anaylsis and ASTs.</p>
+									<a style="color: var(--highlight); text-decoration:	underline;" href="https://github.com/fawfle/stackscript/" target="_blank">Link to StackScript Repository</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+						<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree" style="font-size: 24px">
+							Pushing Pencils
+						</button>
+					</h2>
+					<div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+						<div class="accordion-body">
+							<div class="row">
+								<div class="col">
+									<img src="../resources/pushing-pencils.png" class="img-fluid ms-2" alt="game">
+								</div>
+								<div class="col-9 center-text">
+									<strong>Pushing Pencils</strong>
+									<p>
+										Pushing Pencils is a game about work developed in two days with some friends. The game is a bureaucratic desktop simulator where you perform office work. Made in Godot, the game taught me a lot about the editor and how to efficiently make games. The project also made me better at working with other people and combining workloads on code. It was a big challenge to code with other people, but we managed to organize everything effectively.
+									</p>
+									<a style="color: var(--highlight); text-decoration:	underline;" href="https://sackboy495.itch.io/pushing-pencils" target="_blank">Link to Game</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
 
 		<footer class="footer text-center fixed-bottom" style="min-height: 4%; background-color: var(--highlight); display: flex; align-items: center;">
 			<div class="container">
